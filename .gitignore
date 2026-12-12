@@ -1,0 +1,21 @@
+﻿# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+
+# Temporary Office files
+~$*
+*.tmp
+
+# Environment and sensitive data
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
