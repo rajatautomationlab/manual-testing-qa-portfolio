@@ -1,2 +1,122 @@
-# manual-testing-qa-portfolio
-End-to-end manual QA testing portfolio demonstrating STLC, test planning, functional testing, regression testing, defect management, requirement traceability and test reporting.
+﻿# Manual Testing QA Portfolio
+
+An end-to-end manual software testing portfolio demonstrating
+practical QA processes across the Software Testing Life Cycle (STLC).
+
+![Project Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+![Testing Type](https://img.shields.io/badge/Testing-Manual-blue)
+![Application](https://img.shields.io/badge/Application-OrangeHRM-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+## Project Overview
+
+This portfolio demonstrates a structured manual testing approach
+for OrangeHRM, a web-based Human Resource Management application.
+
+The project focuses on functional testing, risk-based test design,
+negative testing, exploratory testing, regression testing, defect
+management, requirement traceability and test reporting.
+
+## Application Under Test
+
+- Application: OrangeHRM
+- Domain: Human Resource Management
+- Application Type: Web Application
+- Environment: Public Demo
+- URL: https://opensource-demo.orangehrmlive.com/
+
+## Testing Scope
+
+| Module | Priority | Status |
+|---|---|---|
+| Authentication | High | Planned |
+| PIM - Employee Management | High | Planned |
+| Admin and User Management | High | Planned |
+| Leave Management | Medium | Planned |
+| Employee Directory | Medium | Planned |
+| Dashboard and Navigation | Medium | Planned |
+
+## Testing Types
+
+- Smoke Testing
+- Functional Testing
+- Regression Testing
+- Sanity Testing
+- Negative Testing
+- Boundary Value Analysis
+- Equivalence Partitioning
+- Exploratory Testing
+- UI and Usability Testing
+- Role-Based Functional Testing
+
+## Project Structure
+
+| Directory | Purpose |
+|---|---|
+| 01-requirements | Application overview and requirements |
+| 02-test-planning | Test plan, strategy and risk analysis |
+| 03-test-design | Test scenarios, test cases and test data |
+| 04-test-execution | Test execution results |
+| 05-defect-management | Defect reports and evidence |
+| 06-exploratory-testing | Exploratory testing sessions |
+| 07-traceability | Requirement Traceability Matrix |
+| 08-test-reporting | Test summary and release recommendation |
+
+## Tools and Technologies
+
+- Microsoft Excel
+- Markdown
+- Git
+- GitHub
+- GitHub Issues
+- Windows PowerShell
+- Web Browsers
+
+## Project Roadmap
+
+- [x] Repository initialization
+- [x] Project directory structure
+- [x] Application selection
+- [ ] Application exploration and requirement analysis
+- [ ] Test planning and risk assessment
+- [ ] Test scenario and test case design
+- [ ] Smoke and functional test execution
+- [ ] Defect reporting and tracking
+- [ ] Exploratory testing
+- [ ] Requirement traceability
+- [ ] Final test summary and release recommendation
+
+## Testing Principles
+
+- Risk-based testing and business-critical coverage
+- Traceable requirements and test cases
+- Reproducible defect reports
+- Evidence-driven test execution
+- Meaningful Git commits and pull requests
+- Transparent reporting of limitations and results
+
+## Disclaimer
+
+This is an independent QA portfolio project created for
+educational and professional demonstration purposes.
+
+Requirements are derived from observed application behaviour
+unless explicitly supported by official documentation.
+
+Testing is limited to authorized, non-disruptive activities
+within the public demo environment.
+
+All reported defects and execution results will be based on
+actual observations.
+
+## Author
+
+**Rajat Patil**
+
+QA Engineer | Manual Testing | Test Automation | API Testing
+
+GitHub: https://github.com/rajatautomationlab
+
+## License
+
+This project is licensed under the MIT License.
