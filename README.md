@@ -78,8 +78,9 @@ management, requirement traceability and test reporting.
 - [x] Project directory structure
 - [x] Application selection
 - [x] Application exploration
-- [ ] Requirement analysis and validation
-- [ ] Test planning and risk assessment
+- [x] Candidate requirement analysis
+- [ ] Requirement validation
+- [x] Test planning and risk assessment
 - [ ] Test scenario and test case design
 - [ ] Smoke and functional test execution
 - [ ] Defect reporting and tracking
