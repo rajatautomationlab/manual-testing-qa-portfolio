@@ -59,5 +59,10 @@ documented separately from confirmed observations.
 
 Application access and login have been confirmed.
 
-Detailed module exploration and requirement analysis
+Initial application exploration has been completed across
+all six in-scope modules.
+
+Candidate functional requirements have been documented.
+
+Detailed requirement validation and formal test execution
 are pending.
