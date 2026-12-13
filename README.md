@@ -77,8 +77,10 @@ management, requirement traceability and test reporting.
 - [x] Repository initialization
 - [x] Project directory structure
 - [x] Application selection
-- [ ] Application exploration and requirement analysis
-- [ ] Test planning and risk assessment
+- [x] Application exploration
+- [x] Candidate requirement analysis
+- [ ] Requirement validation
+- [x] Test planning and risk assessment
 - [ ] Test scenario and test case design
 - [ ] Smoke and functional test execution
 - [ ] Defect reporting and tracking
