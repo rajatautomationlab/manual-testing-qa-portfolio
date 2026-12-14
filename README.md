@@ -37,7 +37,7 @@ management, requirement traceability and test reporting.
 | Planned detailed test cases | 75 |
 | Detailed test cases designed | 75 |
 | Smoke scenario candidates | 8 |
-| Smoke test case candidates | 8 |
+| Smoke test cases | 8 |
 | Non-smoke regression candidates | 67 |
 | Requirements mapped to test cases | 45/45 |
 | Test cases with data mappings | 75/75 |
@@ -58,7 +58,7 @@ All test execution results are currently pending.
 | [Test Scenarios](03-test-design/test-scenarios.xlsx) | Draft designed |
 | [Detailed Test Cases](03-test-design/test-cases.xlsx) | Draft designed |
 | [Test Data](03-test-design/test-data.xlsx) | Prepared - Pending setup |
-| Smoke Test Suite | Planned |
+| [Smoke Test Suite](03-test-design/smoke-test-suite.md) | Prepared - Not Run |
 | Test Execution Report | Planned |
 | Defect Log | Planned |
 | Requirement Traceability Matrix | Planned |
@@ -68,12 +68,12 @@ All test execution results are currently pending.
 
 | Module | Priority | Status |
 |---|---|---|
-| Authentication | High | Planned |
-| PIM - Employee Management | High | Planned |
-| Admin and User Management | High | Planned |
-| Leave Management | Medium | Planned |
-| Employee Directory | Medium | Planned |
-| Dashboard and Navigation | Medium | Planned |
+| Authentication | High | Designed - Not Run |
+| PIM - Employee Management | High | Designed - Not Run |
+| Admin and User Management | High | Designed - Not Run |
+| Leave Management | Medium | Designed - Not Run |
+| Employee Directory | Medium | Designed - Not Run |
+| Dashboard and Navigation | Medium | Designed - Not Run |
 
 ## Testing Types
 
@@ -122,6 +122,7 @@ All test execution results are currently pending.
 - [x] Test planning and risk assessment
 - [x] Test scenario design
 - [x] Detailed test case design
+- [x] Test data preparation and smoke suite
 - [ ] Smoke and functional test execution
 - [ ] Defect reporting and tracking
 - [ ] Exploratory testing
