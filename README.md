@@ -35,8 +35,11 @@ management, requirement traceability and test reporting.
 | Identified risks | 12 |
 | Test scenarios designed | 45 |
 | Planned detailed test cases | 75 |
-| Detailed test cases designed | 0 |
+| Detailed test cases designed | 75 |
 | Smoke scenario candidates | 8 |
+| Smoke test case candidates | 8 |
+| Non-smoke regression candidates | 67 |
+| Requirements mapped to test cases | 45/45 |
 | Formal test cases executed | 0 |
 
 All test execution results are currently pending.
@@ -52,7 +55,7 @@ All test execution results are currently pending.
 | [Test Strategy](02-test-planning/test-strategy.md) | Prepared |
 | [Risk Assessment](02-test-planning/risk-assessment.md) | Prepared |
 | [Test Scenarios](03-test-design/test-scenarios.xlsx) | Draft designed |
-| Detailed Test Cases | Planned |
+| [Detailed Test Cases](03-test-design/test-cases.xlsx) | Draft designed |
 | Test Data | Planned |
 | Smoke Test Suite | Planned |
 | Test Execution Report | Planned |
@@ -117,7 +120,7 @@ All test execution results are currently pending.
 - [ ] Requirement validation
 - [x] Test planning and risk assessment
 - [x] Test scenario design
-- [ ] Detailed test case design
+- [x] Detailed test case design
 - [ ] Smoke and functional test execution
 - [ ] Defect reporting and tracking
 - [ ] Exploratory testing
