@@ -40,6 +40,7 @@ management, requirement traceability and test reporting.
 | Smoke test case candidates | 8 |
 | Non-smoke regression candidates | 67 |
 | Requirements mapped to test cases | 45/45 |
+| Test cases with data mappings | 75/75 |
 | Formal test cases executed | 0 |
 
 All test execution results are currently pending.
@@ -56,7 +57,7 @@ All test execution results are currently pending.
 | [Risk Assessment](02-test-planning/risk-assessment.md) | Prepared |
 | [Test Scenarios](03-test-design/test-scenarios.xlsx) | Draft designed |
 | [Detailed Test Cases](03-test-design/test-cases.xlsx) | Draft designed |
-| Test Data | Planned |
+| [Test Data](03-test-design/test-data.xlsx) | Prepared - Pending setup |
 | Smoke Test Suite | Planned |
 | Test Execution Report | Planned |
 | Defect Log | Planned |
