@@ -25,6 +25,41 @@ management, requirement traceability and test reporting.
 - Environment: Public Demo
 - URL: https://opensource-demo.orangehrmlive.com/
 
+## Project Progress
+
+| Metric | Current Status |
+|---|---:|
+| Modules explored | 6 |
+| Candidate functional requirements | 45 |
+| Candidate business rules | 8 |
+| Identified risks | 12 |
+| Test scenarios designed | 45 |
+| Planned detailed test cases | 75 |
+| Detailed test cases designed | 0 |
+| Smoke scenario candidates | 8 |
+| Formal test cases executed | 0 |
+
+All test execution results are currently pending.
+
+## QA Deliverables
+
+| Deliverable | Status |
+|---|---|
+| [Application Overview](01-requirements/application-overview.md) | Completed |
+| [Functional Requirements](01-requirements/functional-requirements.md) | Draft prepared |
+| [Business Rules](01-requirements/business-rules.md) | Draft prepared |
+| [Master Test Plan](02-test-planning/test-plan.md) | Prepared |
+| [Test Strategy](02-test-planning/test-strategy.md) | Prepared |
+| [Risk Assessment](02-test-planning/risk-assessment.md) | Prepared |
+| [Test Scenarios](03-test-design/test-scenarios.xlsx) | Draft designed |
+| Detailed Test Cases | Planned |
+| Test Data | Planned |
+| Smoke Test Suite | Planned |
+| Test Execution Report | Planned |
+| Defect Log | Planned |
+| Requirement Traceability Matrix | Planned |
+| Test Summary Report | Planned |
+
 ## Testing Scope
 
 | Module | Priority | Status |
@@ -81,7 +116,8 @@ management, requirement traceability and test reporting.
 - [x] Candidate requirement analysis
 - [ ] Requirement validation
 - [x] Test planning and risk assessment
-- [ ] Test scenario and test case design
+- [x] Test scenario design
+- [ ] Detailed test case design
 - [ ] Smoke and functional test execution
 - [ ] Defect reporting and tracking
 - [ ] Exploratory testing
