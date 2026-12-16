@@ -6,7 +6,7 @@
 - Author: Rajat Patil
 - Version: 1.0
 - Environment: Public Demo
-- Execution Status: Not Run
+- Execution Status: Completed - Passed
 
 ## 2. Objective
 
@@ -34,14 +34,14 @@ functional testing.
 
 | Order | Test Case ID | Test Scenario ID | Test Objective | Priority | Status |
 |---:|---|---|---|---|---|
-| 1 | TC_AUTH_001 | TS_AUTH_001 | Valid login | High | Not Run |
-| 2 | TC_DASH_001 | TS_DASH_001 | Dashboard after login | High | Not Run |
-| 3 | TC_PIM_001 | TS_PIM_001 | Open employee list | High | Not Run |
-| 4 | TC_PIM_002 | TS_PIM_002 | Create minimum employee | High | Not Run |
-| 5 | TC_ADM_001 | TS_ADM_001 | Open system users | High | Not Run |
-| 6 | TC_LEAVE_001 | TS_LEAVE_001 | Open leave records | High | Not Run |
-| 7 | TC_DIR_001 | TS_DIR_001 | Open employee directory | Medium | Not Run |
-| 8 | TC_AUTH_008 | TS_AUTH_006 | Logout from dashboard | High | Not Run |
+| 1 | TC_AUTH_001 | TS_AUTH_001 | Valid login | High | Pass |
+| 2 | TC_DASH_001 | TS_DASH_001 | Dashboard after login | High | Pass |
+| 3 | TC_PIM_001 | TS_PIM_001 | Open employee list | High | Pass |
+| 4 | TC_PIM_002 | TS_PIM_002 | Create minimum employee | High | Pass |
+| 5 | TC_ADM_001 | TS_ADM_001 | Open system users | High | Pass |
+| 6 | TC_LEAVE_001 | TS_LEAVE_001 | Open leave records | High | Pass |
+| 7 | TC_DIR_001 | TS_DIR_001 | Open employee directory | Medium | Pass |
+| 8 | TC_AUTH_008 | TS_AUTH_006 | Logout from dashboard | High | Pass |
 
 ## 6. Execution Guidelines
 
@@ -77,14 +77,14 @@ and investigate the cause.
 | Metric | Count |
 |---|---:|
 | Planned smoke tests | 8 |
-| Executed | 0 |
-| Passed | 0 |
+| Executed | 8 |
+| Passed | 8 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 8 |
+| Pass | 8 |
 | Not Applicable | 0 |
 
-Smoke readiness: Pending execution.
+Smoke readiness: Passed. All eight smoke tests passed on 2026-12-16.
 
 ## 9. Limitations
 

@@ -41,9 +41,15 @@ management, requirement traceability and test reporting.
 | Non-smoke regression candidates | 67 |
 | Requirements mapped to test cases | 45/45 |
 | Test cases with data mappings | 75/75 |
-| Formal test cases executed | 0 |
+| Formal test cases executed | 8 |
+| Passed test cases | 8 |
+| Failed test cases | 0 |
+| Blocked test cases | 0 |
+| Not Run test cases | 67 |
+| Smoke pass rate | 100% (8/8) |
+| Overall execution coverage | 10.67% (8/75) |
 
-All test execution results are currently pending.
+Smoke testing completed successfully. All eight smoke tests passed. Detailed functional testing is pending.
 
 ## QA Deliverables
 
@@ -58,8 +64,11 @@ All test execution results are currently pending.
 | [Test Scenarios](03-test-design/test-scenarios.xlsx) | Draft designed |
 | [Detailed Test Cases](03-test-design/test-cases.xlsx) | Draft designed |
 | [Test Data](03-test-design/test-data.xlsx) | Prepared - Pending setup |
-| [Smoke Test Suite](03-test-design/smoke-test-suite.md) | Prepared - Not Run |
-| Test Execution Report | Planned |
+| [Smoke Test Suite](03-test-design/smoke-test-suite.md) | Completed - Passed |
+| [Environment Details](04-test-execution/environment-details.md) | Prepared |
+| [Smoke Test Results](04-test-execution/smoke-test-results.xlsx) | 8/8 Passed |
+| [Execution Notes](04-test-execution/execution-notes.md) | In Progress |
+| Functional Test Execution Report | Planned |
 | Defect Log | Planned |
 | Requirement Traceability Matrix | Planned |
 | Test Summary Report | Planned |
@@ -68,12 +77,12 @@ All test execution results are currently pending.
 
 | Module | Priority | Status |
 |---|---|---|
-| Authentication | High | Designed - Not Run |
-| PIM - Employee Management | High | Designed - Not Run |
-| Admin and User Management | High | Designed - Not Run |
-| Leave Management | Medium | Designed - Not Run |
-| Employee Directory | Medium | Designed - Not Run |
-| Dashboard and Navigation | Medium | Designed - Not Run |
+| Authentication | High | Smoke Passed - Functional Pending |
+| PIM - Employee Management | High | Smoke Passed - Functional Pending |
+| Admin and User Management | High | Smoke Passed - Functional Pending |
+| Leave Management | Medium | Smoke Passed - Functional Pending |
+| Employee Directory | Medium | Smoke Passed - Functional Pending |
+| Dashboard and Navigation | Medium | Smoke Passed - Functional Pending |
 
 ## Testing Types
 
@@ -123,7 +132,8 @@ All test execution results are currently pending.
 - [x] Test scenario design
 - [x] Detailed test case design
 - [x] Test data preparation and smoke suite
-- [ ] Smoke and functional test execution
+- [x] Smoke test execution
+- [ ] Functional test execution
 - [ ] Defect reporting and tracking
 - [ ] Exploratory testing
 - [ ] Requirement traceability
