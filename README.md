@@ -41,15 +41,16 @@ management, requirement traceability and test reporting.
 | Non-smoke regression candidates | 67 |
 | Requirements mapped to test cases | 45/45 |
 | Test cases with data mappings | 75/75 |
-| Formal test cases executed | 8 |
-| Passed test cases | 8 |
+| Formal test cases executed | 22 |
+| Passed test cases | 22 |
 | Failed test cases | 0 |
 | Blocked test cases | 0 |
-| Not Run test cases | 67 |
+| Not Run test cases | 53 |
 | Smoke pass rate | 100% (8/8) |
-| Overall execution coverage | 10.67% (8/75) |
+| Overall executed test pass rate | 100% (22/22) |
+| Overall execution coverage | 29.33% (22/75) |
 
-Smoke testing completed successfully. All eight smoke tests passed. Detailed functional testing is pending.
+Smoke testing completed successfully. Functional testing is in progress, with 22 of 75 test cases executed and passed.
 
 ## QA Deliverables
 
@@ -68,7 +69,7 @@ Smoke testing completed successfully. All eight smoke tests passed. Detailed fun
 | [Environment Details](04-test-execution/environment-details.md) | Prepared |
 | [Smoke Test Results](04-test-execution/smoke-test-results.xlsx) | 8/8 Passed |
 | [Execution Notes](04-test-execution/execution-notes.md) | In Progress |
-| Functional Test Execution Report | Planned |
+| [Functional Test Execution Report](04-test-execution/functional-test-results.xlsx) | 14/14 Passed |
 | Defect Log | Planned |
 | Requirement Traceability Matrix | Planned |
 | Test Summary Report | Planned |
@@ -77,8 +78,8 @@ Smoke testing completed successfully. All eight smoke tests passed. Detailed fun
 
 | Module | Priority | Status |
 |---|---|---|
-| Authentication | High | Smoke Passed - Functional Pending |
-| PIM - Employee Management | High | Smoke Passed - Functional Pending |
+| Authentication | High | 12/12 Passed |
+| PIM - Employee Management | High | 6/20 Passed - In Progress |
 | Admin and User Management | High | Smoke Passed - Functional Pending |
 | Leave Management | Medium | Smoke Passed - Functional Pending |
 | Employee Directory | Medium | Smoke Passed - Functional Pending |

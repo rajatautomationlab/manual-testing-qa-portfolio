@@ -84,3 +84,62 @@ and does not establish complete application quality.
 - Negative and boundary-value testing.
 - Remaining module execution.
 - Defect investigation and reporting.
+
+---
+
+## 8. Functional Execution Session - Day 5
+
+- Session ID: RUN_FUNC_001
+- Execution Date: 2026-12-17
+- Tester: Rajat Patil
+- Environment: OrangeHRM Public Demo
+
+### Session Results
+
+| Metric | Count |
+|---|---:|
+| Selected test cases | 14 |
+| Executed | 14 |
+| Passed | 14 |
+| Failed | 0 |
+| Blocked | 0 |
+| Pass rate | 100% |
+
+### Coverage
+
+- Authentication: 10 additional test cases passed.
+- PIM: 4 additional test cases passed.
+- Positive and negative authentication scenarios.
+- Mandatory field validation.
+- Password masking and reset navigation.
+- Session behaviour after logout.
+- Employee search validation.
+
+### Cumulative Results
+
+| Metric | Count |
+|---|---:|
+| Total designed cases | 75 |
+| Executed | 22 |
+| Passed | 22 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 53 |
+
+Overall execution coverage: 29.33%.
+
+Authentication execution is complete for all 12 designed cases.
+
+### Observations
+
+All 14 selected cases were reported as passed.
+No additional defects or blockers were reported.
+
+Routine passed cases do not require individual screenshots.
+
+### Next Steps
+
+- Continue selected employee management workflows.
+- Conduct exploratory testing.
+- Document genuine defects or requirement clarifications.
+- Complete traceability and final reporting.
