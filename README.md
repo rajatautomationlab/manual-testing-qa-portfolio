@@ -49,6 +49,10 @@ management, requirement traceability and test reporting.
 | Smoke pass rate | 100% (8/8) |
 | Overall executed test pass rate | 100% (22/22) |
 | Overall execution coverage | 29.33% (22/75) |
+| Exploratory sessions completed | 1 |
+| Exploratory findings | 3 |
+| Confirmed defects | 0 |
+| Findings awaiting triage | 3 |
 
 Smoke testing completed successfully. Functional testing is in progress, with 22 of 75 test cases executed and passed.
 
@@ -70,7 +74,11 @@ Smoke testing completed successfully. Functional testing is in progress, with 22
 | [Smoke Test Results](04-test-execution/smoke-test-results.xlsx) | 8/8 Passed |
 | [Execution Notes](04-test-execution/execution-notes.md) | In Progress |
 | [Functional Test Execution Report](04-test-execution/functional-test-results.xlsx) | 14/14 Passed |
-| Defect Log | Planned |
+| [Defect Log](05-defect-management/defect-log.xlsx) | 3 Findings - Pending Triage |
+| [Exploratory Test Report](06-exploratory-testing/exploratory-test-report.md) | Session Completed |
+| [Finding Details](05-defect-management/finding-details.md) | Documented |
+| [Defect Management Process](05-defect-management/defect-management-process.md) | Prepared |
+| [Defect Report Template](05-defect-management/defect-report-template.md) | Prepared |
 | Requirement Traceability Matrix | Planned |
 | Test Summary Report | Planned |
 
@@ -135,8 +143,9 @@ Smoke testing completed successfully. Functional testing is in progress, with 22
 - [x] Test data preparation and smoke suite
 - [x] Smoke test execution
 - [ ] Functional test execution
-- [ ] Defect reporting and tracking
-- [ ] Exploratory testing
+- [x] Defect management setup and initial findings
+- [ ] Finding validation and triage
+- [x] Exploratory testing
 - [ ] Requirement traceability
 - [ ] Final test summary and release recommendation
 
