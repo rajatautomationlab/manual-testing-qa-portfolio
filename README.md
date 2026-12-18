@@ -40,6 +40,11 @@ management, requirement traceability and test reporting.
 | Smoke test cases | 8 |
 | Non-smoke regression candidates | 67 |
 | Requirements mapped to test cases | 45/45 |
+| Requirement design coverage | 100% (45/45) |
+| Requirements with execution started | 35.56% (16/45) |
+| Requirements with all mapped tests passed | 33.33% (15/45) |
+| Partially executed requirements | 1 |
+| Requirements not started | 29 |
 | Test cases with data mappings | 75/75 |
 | Formal test cases executed | 22 |
 | Passed test cases | 22 |
@@ -79,7 +84,8 @@ Smoke testing completed successfully. Functional testing is in progress, with 22
 | [Finding Details](05-defect-management/finding-details.md) | Documented |
 | [Defect Management Process](05-defect-management/defect-management-process.md) | Prepared |
 | [Defect Report Template](05-defect-management/defect-report-template.md) | Prepared |
-| Requirement Traceability Matrix | Planned |
+| [Requirement Traceability Matrix](07-traceability/RTM.xlsx) | Prepared - 45/45 Mapped |
+| [Coverage Assessment](07-traceability/coverage-assessment.md) | Completed |
 | Test Summary Report | Planned |
 
 ## Testing Scope
@@ -146,7 +152,7 @@ Smoke testing completed successfully. Functional testing is in progress, with 22
 - [x] Defect management setup and initial findings
 - [ ] Finding validation and triage
 - [x] Exploratory testing
-- [ ] Requirement traceability
+- [x] Requirement traceability
 - [ ] Final test summary and release recommendation
 
 ## Testing Principles
