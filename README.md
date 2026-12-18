@@ -3,7 +3,7 @@
 An end-to-end manual software testing portfolio demonstrating
 practical QA processes across the Software Testing Life Cycle (STLC).
 
-![Project Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+![Project Status](https://img.shields.io/badge/Portfolio-Completed-brightgreen)
 ![Testing Type](https://img.shields.io/badge/Testing-Manual-blue)
 ![Application](https://img.shields.io/badge/Application-OrangeHRM-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
@@ -25,7 +25,7 @@ management, requirement traceability and test reporting.
 - Environment: Public Demo
 - URL: https://opensource-demo.orangehrmlive.com/
 
-## Project Progress
+## Final QA Metrics
 
 | Metric | Current Status |
 |---|---:|
@@ -77,7 +77,7 @@ Selected smoke and functional testing sessions are complete, with 22 of 75 test 
 | [Smoke Test Suite](03-test-design/smoke-test-suite.md) | Completed - Passed |
 | [Environment Details](04-test-execution/environment-details.md) | Prepared |
 | [Smoke Test Results](04-test-execution/smoke-test-results.xlsx) | 8/8 Passed |
-| [Execution Notes](04-test-execution/execution-notes.md) | In Progress |
+| [Execution Notes](04-test-execution/execution-notes.md) | Recorded for Executed Sessions |
 | [Functional Test Execution Report](04-test-execution/functional-test-results.xlsx) | 14/14 Passed |
 | [Defect Log](05-defect-management/defect-log.xlsx) | 3 Findings - Pending Triage |
 | [Exploratory Test Report](06-exploratory-testing/exploratory-test-report.md) | Session Completed |
@@ -95,13 +95,13 @@ Selected smoke and functional testing sessions are complete, with 22 of 75 test 
 | Module | Priority | Status |
 |---|---|---|
 | Authentication | High | 12/12 Passed |
-| PIM - Employee Management | High | 6/20 Passed - In Progress |
-| Admin and User Management | High | Smoke Passed - Functional Pending |
-| Leave Management | Medium | Smoke Passed - Functional Pending |
-| Employee Directory | Medium | Smoke Passed - Functional Pending |
-| Dashboard and Navigation | Medium | Smoke Passed - Functional Pending |
+| PIM - Employee Management | High | 6/20 Passed - Partial Coverage |
+| Admin and User Management | High | 1/16 Passed - Partial Coverage |
+| Leave Management | Medium | 1/15 Passed - Partial Coverage |
+| Employee Directory | Medium | 1/7 Passed - Partial Coverage |
+| Dashboard and Navigation | Medium | 1/5 Passed - Partial Coverage |
 
-## Testing Types
+## Testing Approaches Covered in Design and Execution
 
 - Smoke Testing
 - Functional Testing
@@ -150,12 +150,14 @@ Selected smoke and functional testing sessions are complete, with 22 of 75 test 
 - [x] Detailed test case design
 - [x] Test data preparation and smoke suite
 - [x] Smoke test execution
-- [ ] Functional test execution
+- [x] Selected functional test execution
+- [ ] Remaining regression test execution
 - [x] Defect management setup and initial findings
 - [ ] Finding validation and triage
 - [x] Exploratory testing
 - [x] Requirement traceability
 - [x] Final test summary and release recommendation
+- [x] Portfolio finalization
 
 ## Testing Principles
 
