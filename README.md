@@ -59,7 +59,7 @@ management, requirement traceability and test reporting.
 | Confirmed defects | 0 |
 | Findings awaiting triage | 3 |
 
-Smoke testing completed successfully. Functional testing is in progress, with 22 of 75 test cases executed and passed.
+Selected smoke and functional testing sessions are complete, with 22 of 75 test cases executed and passed. Final reporting is complete; remaining regression coverage and exploratory finding triage are documented as outstanding.
 
 ## QA Deliverables
 
@@ -86,7 +86,9 @@ Smoke testing completed successfully. Functional testing is in progress, with 22
 | [Defect Report Template](05-defect-management/defect-report-template.md) | Prepared |
 | [Requirement Traceability Matrix](07-traceability/RTM.xlsx) | Prepared - 45/45 Mapped |
 | [Coverage Assessment](07-traceability/coverage-assessment.md) | Completed |
-| Test Summary Report | Planned |
+| [Test Summary Report](08-test-reporting/test-summary-report.md) | Completed |
+| [Execution Dashboard](08-test-reporting/execution-dashboard.md) | Completed |
+| [Test Closure Report](08-test-reporting/test-closure-report.md) | Completed - Residual Risks Documented |
 
 ## Testing Scope
 
@@ -153,7 +155,7 @@ Smoke testing completed successfully. Functional testing is in progress, with 22
 - [ ] Finding validation and triage
 - [x] Exploratory testing
 - [x] Requirement traceability
-- [ ] Final test summary and release recommendation
+- [x] Final test summary and release recommendation
 
 ## Testing Principles
 
